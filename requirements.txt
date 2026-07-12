@@ -1,0 +1,18 @@
+# Validated with Python 3.10 and the host's CUDA 12.8 driver.
+# The scripts use SWIFT 3.x CLI arguments such as:
+#   swift sft --train_type lora
+torch==2.8.0
+torchvision==0.23.0
+ms-swift==3.12.6
+transformers==4.57.6
+
+# Model and dataset hub access.
+modelscope>=1.23
+huggingface-hub>=0.24
+
+# Common multimodal/model IO dependencies used by SWIFT and PaliGemma-style runs.
+pillow>=10.0
+safetensors>=0.4.3
+sentencepiece>=0.2.0
+protobuf>=4.25
+tqdm>=4.66
